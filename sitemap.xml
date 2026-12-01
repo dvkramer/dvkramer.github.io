@@ -13,6 +13,18 @@
     <loc>https://dvkramer.github.io/portfolio</loc>
   </url>
 
+  <url>
+    <loc>https://dvkramer.github.io/mustafa-suleyman/</loc>
+  </url>
+
+  <url>
+    <loc>https://dvkramer.github.io/mustafa-suleyman/journal</loc>
+  </url>
+
+  <url>
+    <loc>https://dvkramer.github.io/mustafa-suleyman/research/frontier-model-releases</loc>
+  </url>
+
   <!-- Add more <url> entries here if you create more pages -->
 
 </urlset>
